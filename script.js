@@ -1,6 +1,3 @@
-// Dynamic Year
-document.getElementById('year').textContent = new Date().getFullYear();
-
 // Smooth Scroll
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
